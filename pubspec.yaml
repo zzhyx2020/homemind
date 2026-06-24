@@ -1,0 +1,55 @@
+name: family_app
+description: HomeMind - 家庭健康管理应用
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 数据库
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # 密码加密（AES-256）
+  encrypt: ^5.0.3
+  flutter_secure_storage: ^9.0.0
+
+  # 生物识别（指纹/面容ID）
+  local_auth: ^2.1.8
+
+  # 图片选择
+  image_picker: ^1.0.7
+  path_provider: ^2.1.2
+  file_picker: ^10.3.10
+  open_filex: ^4.5.0
+
+  # 图表（健康趋势）
+  fl_chart: ^0.66.2
+
+  # 备份导出
+  crypto: ^3.0.3
+
+  # 工具
+  intl: ^0.18.1
+  uuid: ^4.3.3
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_launcher_icons:
+    android: true
+    ios: false
+    image_path: "assets/images/app_icon.png"
