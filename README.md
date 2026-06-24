@@ -1,4 +1,4 @@
-# family_app
+# HomeMind
 
 A new Flutter project.
 
